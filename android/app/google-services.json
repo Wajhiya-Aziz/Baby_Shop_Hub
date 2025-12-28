@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "743247523592",
+    "project_id": "myapp-a643e",
+    "storage_bucket": "myapp-a643e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743247523592:android:e4a7f08e0040c0b35186bd",
+        "android_client_info": {
+          "package_name": "com.example.flutterapp1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUnw5tAAy-VfQOxeYekmpGjHn1oN44UdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:743247523592:android:e40f253e8266b7965186bd",
+        "android_client_info": {
+          "package_name": "com.mycompany.freshcartapptemplate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUnw5tAAy-VfQOxeYekmpGjHn1oN44UdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
